@@ -1,0 +1,6 @@
+{
+  "name": "Is This Business Legit?",
+  "description": "Kenya's AI-powered scam protection app with live 3 KES verification checks, community scam reports, scam school, and 50 KES practical online skills courses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
